@@ -1,0 +1,20 @@
+# Bağımlılıklar
+node_modules/
+
+# Ortam değişkenleri — ASLA commit'leme
+.env
+
+# Log dosyaları
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
